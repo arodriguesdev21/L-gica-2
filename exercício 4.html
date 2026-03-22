@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+
+        // 4. Faça um programa que leia 3 valores informados pelo usuário
+        // (considere que não serão informados valores iguais) e escrever a soma dos 2 maiores.
+
+        let valor1 = Number(prompt("Olá usuário, digite um número:"));
+        let valor2 = Number(prompt("Digite um segundo número:"));
+        let valor3 = Number(prompt("Digite um terceiro número:"));
+
+        let soma;
+
+        if (valor1 < valor2 && valor1 < valor3) {
+            soma = valor2 + valor3;
+        } else if (valor2 < valor1 && valor2 < valor3) {
+            soma = valor1 + valor3;
+        } else {
+            soma = valor1 + valor2;
+        }
+
+        alert("A soma dos dois maiores é: " + soma);
+
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+        // Faça um programa que receba quatro valores informados pelo usuário, mas informe somente o primeiro, o último e o
+        // maior de todos eles (considere que todos os números informados serão diferentes)
+        let valores = [];
+
+        for (let i = 0; i < 4; i++) {
+            let numero = Number(prompt(`Digite o ${i + 1}º número:`));
+            valores.push(numero);
+        }
+
+        let primeiro = valores[0];
+        //Abaixo convertendo quantidade em posição
+        let ultimo = valores[valores.length - 1];
+        let maior = Math.max(...valores);
+
+        alert(
+            `Primeiro valor: ${primeiro}\n` +
+            `Último valor: ${ultimo}\n` +
+            `Maior valor: ${maior}`)
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

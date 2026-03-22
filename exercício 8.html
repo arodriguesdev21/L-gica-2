@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+        //Escreva um programa que calcule a média de quatro números informados pelo usuário, mas somente se esses números 
+        //forem maiores que 0 e menores que 10. No final, se a média for maior que cinco o usuário receberá 
+        //uma mensagem "Você passou no teste". Em qualquer outra situação, ele receberá uma mensagem de "tente novamente"
+
+        let valores = [];
+        let soma = 0;
+        let quantidadeValidos = 0;
+
+        for (let i = 0; i < 4; i++) {
+            let numero = Number(prompt(`Digite o ${i + 1}º número:`));
+
+            // Verifica se está entre 0 e 10
+            if (numero > 0 && numero < 10) {
+                soma += numero;
+                quantidadeValidos++;
+                valores.push(numero);
+            } else {
+                alert("Valor inválido! Digite apenas números entre 0 e 10.");
+                i--;
+            }
+        }
+
+        let media = soma / quantidadeValidos;
+
+        if (media > 5) {
+            alert(`Média: ${media}\nVocê passou no teste`);
+        } else {
+            alert(`Média: ${media}\nTente novamente`);
+        }
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+
+        // 5.  Faça um programa que leia 6 valores informados pelo usuário, calcule, 
+        // exiba os números informados e escreva a média aritmética desses valores lidos.
+
+        let valores = [];
+
+        for (let i = 0; i < 6; i++) {
+            let numero = Number(prompt(`Digite o ${i + 1}º número:`));
+            valores.push(numero);
+        }
+
+        let soma = valores.reduce((acc, val) => acc + val, 0);
+        let media = soma / valores.length;
+
+        alert(`Valores: ${valores.join(" - ")}\nMédia: ${media}`);
+        
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>
